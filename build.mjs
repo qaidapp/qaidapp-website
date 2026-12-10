@@ -99,7 +99,7 @@ function layout(lang, page, meta, body) {
   <a class="skip" href="#main">${t.skip}</a>
   <div class="topbar">
     <div class="wrap">
-      <a href="mailto:qaidapp.ai@gmail.com"><span class="ico ico-mail" aria-hidden="true"></span>qaidapp.ai@gmail.com</a>
+      <a href="mailto:info@qaidapp.com"><span class="ico ico-mail" aria-hidden="true"></span>info@qaidapp.com</a>
       <span class="hide-s"><span class="ico ico-clock" aria-hidden="true" style="vertical-align:-3px;margin-inline-end:8px"></span>${t.topNote}</span>
       <div class="end">
         <a class="hide-s" href="${href(lang, "download")}"><span class="ico ico-download" aria-hidden="true"></span>${t.download}</a>
@@ -128,7 +128,7 @@ ${body}
         <div><a class="brand" href="${t.home}"><span class="mark" aria-hidden="true"></span><span>${t.brand}<small>${t.tagline}</small></span></a><p>${t.footAbout}</p></div>
         <div><h3>${t.footProduct}</h3><ul>${list(lang, t.product)}</ul></div>
         <div><h3>${t.footHelp}</h3><ul>${list(lang, t.help)}</ul></div>
-        <div><h3>${t.footLegal}</h3><ul>${list(lang, t.legal)}<li><a href="mailto:qaidapp.ai@gmail.com">qaidapp.ai@gmail.com</a></li></ul></div>
+        <div><h3>${t.footLegal}</h3><ul>${list(lang, t.legal)}<li><a href="mailto:info@qaidapp.com">info@qaidapp.com</a></li></ul></div>
       </div>
       <div class="legal"><p>${t.rights}</p><p>${t.made}</p></div>
     </div>
