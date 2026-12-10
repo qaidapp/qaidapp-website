@@ -1,42 +1,80 @@
 <!-- page: index | title: QaidApp | Project bookkeeping from a WhatsApp message | description: Record your projects' expenses and client payments with a WhatsApp message, follow the balance, contract value and profit and loss in the app, and get reports by email. -->
-    <section class="hero">
+    <section class="hero photo" style="--img:url('https://images.unsplash.com/photo-1599995903128-531fc7fb694b?auto=format&fit=crop&w=2000&q=70')">
       <div class="wrap">
         <div>
-          <h1>One WhatsApp message becomes an entry in your project's books.<span class="line2">No spreadsheets, no ledgers.</span></h1>
+          <p class="kicker">Bookkeeping for engineering projects</p>
+          <h1>One WhatsApp message becomes an entry in your project's books</h1>
           <p class="lead">Type “<bdi lang="ar">نقل 300</bdi>” (transport 300) or “<bdi lang="ar">دفعت للسباك ألفين امبارح</bdi>” (I paid the plumber 2,000 yesterday), and QaidApp reads the item, the amount and the date, then records it in the project once you tap Confirm. Balances, reports and profit are ready whenever you ask.</p>
           <div class="actions">
-            <a class="btn btn-orange" href="/en/contact.html">Start with QaidApp</a>
-            <a class="btn btn-ghost" href="/en/guide.html">See the commands</a>
+            <a class="btn btn-orange" href="/en/contact.html">Start your free trial</a>
+            <a class="btn btn-line" href="/en/guide.html">See the commands</a>
           </div>
-          <p class="hero-note">For contractors and engineering firms running several projects for several clients. Commands are written in Arabic.</p>
+          <ul class="hero-points">
+            <li><span class="ico ico-check" aria-hidden="true"></span>No app needed for employees</li>
+            <li><span class="ico ico-check" aria-hidden="true"></span>7-day free trial</li>
+            <li><span class="ico ico-check" aria-hidden="true"></span>Commands are written in Arabic</li>
+          </ul>
         </div>
-        <div class="demo" aria-label="Example: a message becomes an entry">
-          <div class="chat">
-            <div class="chat-head"><span class="mark" aria-hidden="true"></span><div>QaidApp<span>Project: Maadi</span></div></div>
-            <div class="seq">
-              <div class="bubble me"><bdi lang="ar">نقل 300</bdi></div>
-              <div class="bubble bot"><b>Entry 20</b>
-                <ul class="rows"><li><span>Project</span><span>Maadi</span></li><li><span>Amount</span><span class="num">EGP 300</span></li><li><span>Date</span><span class="num">09/12/2026</span></li></ul>
-                Which item do you mean?</div>
-              <div class="choices"><span class="pick">Load transport</span><span>Transport</span></div>
-              <div class="bubble bot"><span class="done">✓ Entry 20 recorded</span><br>Load transport: <span class="num">EGP 300</span></div>
+        <div class="hero-visual" aria-label="Example: a message becomes an entry">
+          <div class="device">
+            <div class="screen">
+              <div class="chat-head"><span class="mark" aria-hidden="true"></span><div>QaidApp<span>Project: Maadi</span></div></div>
+              <div class="chat-body seq">
+                <div class="bubble me"><bdi lang="ar">نقل 300</bdi></div>
+                <div class="bubble bot"><b>Entry 20</b>
+                  <ul class="rows"><li><span>Project</span><span>Maadi</span></li><li><span>Amount</span><span class="num">EGP 300</span></li><li><span>Date</span><span class="num">09/12/2026</span></li></ul>
+                  Which item do you mean?</div>
+                <div class="choices"><span class="pick">Load transport</span><span>Transport</span></div>
+                <div class="bubble bot"><span class="done">✓ Entry 20 recorded</span><br>Load transport: <span class="num">EGP 300</span></div>
+              </div>
             </div>
           </div>
           <div class="ledger">
             <h3><span>Maadi entries today</span><span>EGP</span></h3>
             <table>
-              <tr><td>#19 Transport</td><td class="num neg">(150)</td></tr>
-              <tr class="new"><td>#20 Load transport</td><td class="num neg">(300)</td></tr>
-              <tr class="total"><td>Spent today</td><td class="num">450</td></tr>
+              <tr><td>#19 Transport</td><td class="neg">(150)</td></tr>
+              <tr class="new"><td>#20 Load transport</td><td class="neg">(300)</td></tr>
+              <tr class="total"><td>Spent today</td><td>450</td></tr>
             </table>
           </div>
         </div>
       </div>
     </section>
 
+    <section class="services" aria-label="What QaidApp does">
+      <div class="wrap">
+        <div class="grid">
+          <a class="service" href="/en/features.html#whatsapp"><span class="ico ico-chat" aria-hidden="true"></span><h3>Entries from WhatsApp</h3><p>Item and amount in a message, in standard Arabic or dialect.</p></a>
+          <a class="service" href="/en/features.html#app"><span class="ico ico-phone" aria-hidden="true"></span><h3>The manager's app</h3><p>A dashboard per project, permissions per employee.</p></a>
+          <a class="service" href="/en/features.html#reports"><span class="ico ico-mail" aria-hidden="true"></span><h3>Reports by email</h3><p>Daily, weekly and monthly, with an Excel file.</p></a>
+          <a class="service" href="/en/features.html#pnl"><span class="ico ico-chart" aria-hidden="true"></span><h3>Profit and loss</h3><p>For one project or all of them, the accountant's way.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="site">
+      <div class="wrap split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1620082691363-8283e2f7bf61?auto=format&fit=crop&w=1100&q=70" alt="An engineer in a hard hat typing on his phone on site" loading="lazy" width="1100" height="935">
+          <div class="badge"><span class="ico ico-clock" aria-hidden="true"></span><div><b>Recorded when paid</b><span>From the site, without waiting for the end of the day</span></div></div>
+        </div>
+        <div>
+          <p class="kicker">From the site to the books</p>
+          <h2 id="site">Expenses are recorded where they are paid</h2>
+          <p class="lead">The site engineer and the supervisor send expenses from their phones in the chat they use every day. The manager sees the balance up to date in the app without asking anyone.</p>
+          <ul class="checks">
+            <li>Nothing is saved before Confirm, and if the words could mean more than one item it asks which one</li>
+            <li>Every entry has a number, date, item and author, and every change is kept in its log</li>
+            <li>Only numbers the manager adds can record entries</li>
+          </ul>
+          <div class="actions"><a class="btn btn-petrol" href="/en/features.html">All features</a></div>
+        </div>
+      </div>
+    </section>
+
     <section class="band band-orange" aria-labelledby="how">
       <div class="wrap">
-        <div class="band-head"><h2 id="how">How it works</h2><p>Three steps, all inside the WhatsApp chat everyone on site already uses.</p></div>
+        <div class="band-head center"><p class="kicker">How it works</p><h2 id="how">Three steps, all on WhatsApp</h2></div>
         <ol class="steps">
           <li><h3>Write what you spent or received</h3><p>The item then the amount, like <code lang="ar">كهرباء 1500</code>, or in your own words. A past date or several entries in one message work too.</p></li>
           <li><h3>Confirm with one tap</h3><p>QaidApp shows the entry with its number, project and item before saving. If the words could mean more than one item, it asks which one, so nothing is recorded wrong.</p></li>
@@ -45,12 +83,13 @@
       </div>
     </section>
 
-    <section class="band on-light" aria-labelledby="what">
+    <section class="band band-wash" aria-labelledby="what">
       <div class="wrap">
-        <div class="band-head"><h2 id="what">Everything a project account needs</h2><p>From the first entry to the profit and loss statement, with the same figures on WhatsApp, in the app and by email.</p></div>
+        <div class="band-head center"><p class="kicker">Features</p><h2 id="what">Everything a project account needs</h2><p>From the first entry to the profit and loss statement, with the same figures on WhatsApp, in the app and by email.</p></div>
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-chat" aria-hidden="true"></span></span>
             <h3>WhatsApp that understands how people write</h3>
             <p>No strict format to memorise. QaidApp reads standard Arabic and dialects, numbers written as words, and contracting vocabulary: cement goes to building materials, a plumber to plumbing, tea to sundries.</p>
             <ul><li>Edit, delete or undo your latest entries</li><li>Open, close and switch projects by message</li><li>When it does not understand, it offers choices instead of an unrelated reply</li></ul>
@@ -62,6 +101,7 @@
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-chart" aria-hidden="true"></span></span>
             <h3>Profit and loss, the accountant's way</h3>
             <p>A cash-basis statement: revenue collected, cost of revenue by class, gross profit, then general expenses such as office rent and administrative salaries, and net profit with its margin.</p>
             <ul><li>One project or all projects, monthly, quarterly or yearly</li><li>Contract indicators: collected, remaining and spent against the contract value</li><li>A PDF to print, or the statement sent to your email</li></ul>
@@ -81,6 +121,7 @@
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-users" aria-hidden="true"></span></span>
             <h3>An app for the manager, permissions for every employee</h3>
             <p>A dashboard per project, the entries by date and type, and entry editing with a log that keeps every addition, change and deletion with its time and author.</p>
             <ul><li>The manager adds employees and sets each one's projects and permissions</li><li>Main items and sub-items are managed from the app</li><li>Deleted entries stay in the log and the manager can restore them</li></ul>
@@ -96,25 +137,51 @@
           </div>
         </div>
 
-        <div class="actions"><a class="btn btn-petrol" href="/en/features.html">All features</a></div>
       </div>
     </section>
 
-    <section class="band band-light" aria-labelledby="who">
+    <section class="band" aria-labelledby="who">
       <div class="wrap">
-        <div class="band-head"><h2 id="who">Who QaidApp is for</h2></div>
-        <div class="who">
-          <div><h3>The contractor</h3><p>Knows each project's balance and the share of the contract spent at any moment, without waiting for the month-end statement.</p></div>
-          <div><h3>The site engineer</h3><p>Records an expense the moment it is paid, from the phone, with a message. No app and no training.</p></div>
-          <div><h3>The accountant</h3><p>Receives numbered entries with date, item and author, and Excel reports ready for review.</p></div>
+        <div class="band-head center"><p class="kicker">Who QaidApp is for</p><h2 id="who">Everyone who touches the project's money</h2></div>
+        <div class="cards">
+          <article class="card"><img src="https://images.unsplash.com/photo-1543965860-82ed7d542cc4?auto=format&fit=crop&w=800&q=70" alt="A businessman checking his phone in the city" loading="lazy" width="800" height="500">
+            <div class="body"><span class="ico-tile"><span class="ico ico-chart" aria-hidden="true"></span></span><h3>The contractor and owner</h3><p>Knows each project's balance and the share of the contract spent at any moment, without waiting for the month-end statement.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=70" alt="A team in hard hats on a construction site" loading="lazy" width="800" height="500">
+            <div class="body"><span class="ico-tile"><span class="ico ico-helmet" aria-hidden="true"></span></span><h3>The site engineer and supervisor</h3><p>Records an expense the moment it is paid, from the phone, with a message. No app and no training.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1775163024488-e88e4a71179f?auto=format&fit=crop&w=800&q=70" alt="Financial papers being reviewed on a desk" loading="lazy" width="800" height="500">
+            <div class="body"><span class="ico-tile"><span class="ico ico-calc" aria-hidden="true"></span></span><h3>The accountant</h3><p>Receives numbered entries with date, item and author, and Excel reports ready for review.</p></div></article>
         </div>
       </div>
     </section>
 
-    <section class="band band-petrol" aria-labelledby="start">
-      <div class="wrap cta">
-        <div><h2 id="start">Ready to record your first entry?</h2><p class="lead">Write to us and we set up your account and projects, so you can start on WhatsApp.</p></div>
-        <div class="actions"><a class="btn btn-orange" href="/en/contact.html">Contact us</a><a class="btn btn-ghost" href="/en/download.html">Get the app</a></div>
+    <section class="band band-petrol" aria-labelledby="price">
+      <div class="wrap split">
+        <div>
+          <p class="kicker">Pricing</p>
+          <h2 id="price">One clear price, and a free trial before you pay</h2>
+          <p class="lead" style="color:rgba(255,255,255,.88)">Start with the basic plan for a manager and two employees, and add users whenever you need them.</p>
+          <ul class="checks">
+            <li>7 days free with every feature</li>
+            <li>Each extra user is $3 a month</li>
+            <li>A weekly backup of all your entries by email</li>
+          </ul>
+        </div>
+        <div class="plan main">
+          <span class="tag">The best place to start</span>
+          <h3>Basic plan</h3>
+          <p class="sub">A manager + two employees</p>
+          <div class="price"><b>$10</b><span>a month</span></div>
+          <ul class="checks"><li>Entries from WhatsApp and the app</li><li>Email reports and profit and loss</li><li>Permissions and the edit log</li></ul>
+          <a class="btn btn-orange" href="/en/pricing.html">Pricing details</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-photo photo" style="--img:url('https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?auto=format&fit=crop&w=2000&q=70')" aria-labelledby="start">
+      <div class="wrap">
+        <h2 id="start">Ready to record your first entry from the site?</h2>
+        <p class="lead">Write to us and we set up your account, projects and employees, so you can start on WhatsApp the day your account arrives.</p>
+        <div class="actions"><a class="btn btn-orange" href="/en/contact.html">Start your free trial</a><a class="btn btn-line" href="/en/download.html">Get the app</a></div>
       </div>
     </section>
 
@@ -123,11 +190,12 @@
       <div class="wrap"><h1>Features</h1><p class="lead">Everything in QaidApp, from the first message to the profit and loss statement.</p></div>
     </section>
 
-    <section class="band on-light">
+    <section class="band">
       <div class="wrap">
         <div class="feature">
           <div>
-            <h2>Entries from WhatsApp</h2>
+            <span class="ico-tile"><span class="ico ico-chat" aria-hidden="true"></span></span>
+            <h2 id="whatsapp">Entries from WhatsApp</h2>
             <p>The employee records an expense the moment it is paid, from the phone, in the chat they use every day. Commands are written in Arabic.</p>
             <ul>
               <li>The item then the amount, or a full sentence in their own words</li>
@@ -147,6 +215,7 @@
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-helmet" aria-hidden="true"></span></span>
             <h2>Projects and contract value</h2>
             <p>Each client has a project with its own accounts, and each user has an active project where their messages are recorded.</p>
             <ul>
@@ -169,7 +238,8 @@
 
         <div class="feature">
           <div>
-            <h2>Profit and loss</h2>
+            <span class="ico-tile"><span class="ico ico-chart" aria-hidden="true"></span></span>
+            <h2 id="pnl">Profit and loss</h2>
             <p>A cash-basis statement laid out the way an accountant lays it out, with an accounting class the manager sets for each main item.</p>
             <ul>
               <li>Revenue, and cost of revenue by class: materials, labour, subcontractors, equipment and transport</li>
@@ -191,6 +261,7 @@
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-calc" aria-hidden="true"></span></span>
             <h2>General expenses</h2>
             <p>A fixed general account for costs that belong to no single project, shown in the profit and loss statement beside the projects.</p>
             <ul>
@@ -205,11 +276,12 @@
       </div>
     </section>
 
-    <section class="band band-light">
+    <section class="band band-wash">
       <div class="wrap">
         <div class="feature">
           <div>
-            <h2>The app and permissions</h2>
+            <span class="ico-tile"><span class="ico ico-users" aria-hidden="true"></span></span>
+            <h2 id="app">The app and permissions</h2>
             <p>An Android app for the manager and employees, who sign in with a code sent to them on WhatsApp.</p>
             <ul>
               <li>Project dashboard: contract value, received, spent, net cash and top spending items</li>
@@ -229,7 +301,8 @@
 
         <div class="feature">
           <div>
-            <h2>Reports by email</h2>
+            <span class="ico-tile"><span class="ico ico-mail" aria-hidden="true"></span></span>
+            <h2 id="reports">Reports by email</h2>
             <p>They arrive on schedule, and the manager can request any of them from the app for any project and period.</p>
             <ul>
               <li>Daily every evening, weekly on Saturday, monthly on the first, plus quarterly, half-yearly and yearly</li>
@@ -249,10 +322,62 @@
       </div>
     </section>
 
-    <section class="band band-orange">
-      <div class="wrap cta">
+    <section class="cta-photo photo" style="--img:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=2000&q=70')">
+      <div class="wrap">
         <h2>Ask for your account and start on WhatsApp</h2>
-        <div class="actions"><a class="btn btn-petrol" href="/en/contact.html">Contact us</a><a class="btn btn-ghost" href="/en/guide.html">Command guide</a></div>
+        <p class="lead">Seven free days with every feature, on your real projects.</p>
+        <div class="actions"><a class="btn btn-orange" href="/en/contact.html">Start your free trial</a><a class="btn btn-line" href="/en/guide.html">Command guide</a></div>
+      </div>
+    </section>
+
+<!-- page: pricing | title: Pricing | QaidApp | description: QaidApp's introductory pricing: the basic plan for a manager and two employees at $10 a month, each extra user at $3, with a 7-day free trial. -->
+    <section class="page-head">
+      <div class="wrap"><h1>Pricing</h1><p class="lead">One clear price, and a 7-day free trial with every feature before you pay anything.</p></div>
+    </section>
+
+    <section class="band band-wash">
+      <div class="wrap">
+        <div class="plans">
+          <div class="plan main">
+            <span class="tag">7-day free trial</span>
+            <h3>Basic plan</h3>
+            <p class="sub">For one company account: a manager + two employees</p>
+            <div class="price"><b>$10</b><span>a month</span></div>
+            <ul class="checks">
+              <li>Entries from WhatsApp in your own words, confirmed before saving</li>
+              <li>The Android app: project dashboard, entries and the edit log</li>
+              <li>Projects, contract value and the general account for office costs</li>
+              <li>Daily, weekly and monthly email reports with an Excel file</li>
+              <li>Profit and loss for one project or all projects</li>
+              <li>Permissions per employee, and a weekly backup</li>
+            </ul>
+            <a class="btn btn-orange" href="/en/contact.html">Start your free trial</a>
+          </div>
+          <div class="plan">
+            <h3>Extra user</h3>
+            <p class="sub">A manager or employee beyond the first three</p>
+            <div class="price"><b>$3</b><span>a month per user</span></div>
+            <ul class="checks">
+              <li>The manager adds them from the app with a WhatsApp number</li>
+              <li>With the permissions and projects the manager sets</li>
+              <li>Records on WhatsApp and signs in to the app like every other user</li>
+            </ul>
+            <a class="btn btn-line-dark" href="/en/contact.html">Ask about your account</a>
+          </div>
+        </div>
+        <p class="plan-note">Introductory prices in US dollars before the official launch, and they may change. Payment details are sent to you when your account is opened.</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="band-head center"><p class="kicker">Subscription questions</p><h2>Before you start</h2></div>
+        <div class="faqs">
+          <details class="faq"><summary>What happens when the free trial ends?</summary><p>Once you pay, the account carries on with nothing changed in your data or projects. If you do not subscribe, the account stops, and your data is kept for the period below.</p></details>
+          <details class="faq"><summary>What if a payment is late?</summary><p>There is a 3-day grace period with a reminder message each day, then the account stops until payment is made.</p></details>
+          <details class="faq"><summary>What happens to my data if I stop or cancel?</summary><p>Your data is kept for 60 days from the date the account stops or is cancelled, and you can come back within that time without losing anything. After that it is deleted permanently.</p></details>
+          <details class="faq"><summary>Does every employee need a subscription?</summary><p>The basic plan covers the manager and two employees. Each extra manager or employee is $3 a month.</p></details>
+        </div>
       </div>
     </section>
 
@@ -261,7 +386,7 @@
       <div class="wrap"><h1>Command guide</h1><p class="lead">Commands are written in Arabic, in your own words: these are examples, and many other phrasings work. When a message is not understood, QaidApp offers choices.</p></div>
     </section>
 
-    <section class="prose">
+    <section class="prose band-wash">
       <div class="wrap guide">
         <div class="guide-row"><h3>Record an entry</h3><div><div class="say" lang="ar" dir="rtl"><code>نقل 300</code><code>مصنعية كهرباء 800 الأسطى حسن</code></div><p>The item then the amount; anything after the amount becomes a note. The entry appears with its number for you to confirm.</p></div></div>
         <div class="guide-row"><h3>In your own words</h3><div><div class="say" lang="ar" dir="rtl"><code>استلمت من العميل 10000</code><code>دفعت للسباك ألفين امبارح</code><code>شريت اسمنت ب 4500</code></div><p>The verb sets the direction: “received” is money in, “paid” and “bought” are money out. Numbers written as words are understood.</p></div></div>
@@ -281,8 +406,8 @@
       <div class="wrap"><h1>Frequently asked questions</h1></div>
     </section>
 
-    <section class="prose">
-      <div class="wrap">
+    <section class="prose band-wash">
+      <div class="wrap faqs">
         <details class="faq"><summary>How do I start?</summary><p>Write to us from the contact page and we set up your account with you as its manager. You then add your employees and projects in the app, and each user sends “<bdi lang="ar">مساعدة</bdi>” (help) to the QaidApp number on WhatsApp to begin.</p></details>
         <details class="faq"><summary>Do employees need to install an app?</summary><p>No. Recording entries happens entirely on WhatsApp. The app is for the manager and anyone who follows entries and reports.</p></details>
         <details class="faq"><summary>Who can record entries in my accounts?</summary><p>Only the numbers the manager adds. Messages from any other number are not processed or answered, and each employee sees their own projects and works with the permissions the manager sets.</p></details>
@@ -310,7 +435,7 @@
             <li>Open the app, choose your country and type your registered number without the leading zero.</li>
             <li>Send “<bdi lang="ar">رمز</bdi>” to the QaidApp number on WhatsApp and type the code you receive. It is valid for 10 minutes and one use.</li>
           </ol>
-          <div class="actions"><a class="btn btn-orange" href="https://github.com/qaidapp/qaidapp-android/releases/latest">Download the latest version</a></div>
+          <div class="actions"><a class="btn btn-orange" href="https://github.com/qaidapp/qaidapp-android/releases/latest"><span class="ico ico-download" aria-hidden="true"></span>Download the latest version</a></div>
         </div>
         <aside class="side">
           <h3>Before you download</h3>
@@ -325,14 +450,16 @@
       <div class="wrap"><h1>Contact us</h1><p class="lead">To open an account for your company, ask about the system, or get support.</p></div>
     </section>
 
-    <section class="prose">
+    <section class="prose band-wash">
       <div class="wrap contact">
         <div>
+          <span class="ico-tile"><span class="ico ico-users" aria-hidden="true"></span></span>
           <h2>Open an account</h2>
           <p>Send us your company name, the manager's name and WhatsApp number, and roughly how many projects and employees you have. We set up the account and send you the steps to start.</p>
           <div class="actions"><a class="btn btn-orange" href="mailto:qaidapp.ai@gmail.com?subject=QaidApp%20account%20request">Send an account request</a></div>
         </div>
         <div>
+          <span class="ico-tile"><span class="ico ico-mail" aria-hidden="true"></span></span>
           <h2>Support and questions</h2>
           <p>Write to us at <a href="mailto:qaidapp.ai@gmail.com">qaidapp.ai@gmail.com</a>.</p>
           <p>If you are a registered user, send “<bdi lang="ar">مساعدة</bdi>” (help) to the QaidApp number on WhatsApp to see every command.</p>
@@ -345,7 +472,7 @@
       <div class="wrap"><h1>Privacy policy</h1><p class="updated">Last updated: 10 December 2026</p></div>
     </section>
 
-    <section class="prose">
+    <section class="prose narrow">
       <div class="wrap">
         <h2>Who we are</h2>
         <p>QaidApp is a system for tracking the cash flow of engineering projects through WhatsApp and an Android app, used by an account manager and the users they add.</p>
@@ -374,7 +501,7 @@
       <div class="wrap"><h1>Terms of use</h1><p class="updated">Last updated: 10 December 2026</p></div>
     </section>
 
-    <section class="prose">
+    <section class="prose narrow">
       <div class="wrap">
         <h2>Using the system</h2>
         <p>QaidApp is a tool for recording and following projects' financial entries. It is used by the account manager and the users they add, each with the permissions the manager sets.</p>
