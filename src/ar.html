@@ -1,42 +1,80 @@
 <!-- page: index | title: قيدآب | قيود مشاريعك الهندسية من رسالة واتساب | description: سجّل مصروفات مشاريعك ودفعات عملائك برسالة واتساب، وتابع الرصيد وقيمة العقد والأرباح والخسائر في التطبيق، وتصلك التقارير على بريدك. -->
-    <section class="hero">
+    <section class="hero photo" style="--img:url('https://images.unsplash.com/photo-1599995903128-531fc7fb694b?auto=format&fit=crop&w=2000&q=70')">
       <div class="wrap">
         <div>
-          <h1>رسالة واتساب واحدة تصبح قيدًا في حسابات مشروعك.<span class="line2">بلا جداول ولا دفاتر.</span></h1>
+          <p class="kicker">حسابات المشاريع الهندسية</p>
+          <h1>رسالة واتساب واحدة تصبح قيدًا في حسابات مشروعك</h1>
           <p class="lead">اكتب «نقل 300» أو «دفعت للسباك ألفين امبارح»، فيفهم قيدآب البند والمبلغ والتاريخ، ويسجّله في المشروع بعد أن تضغط «تأكيد». الرصيد والتقارير والأرباح جاهزة متى طلبتها.</p>
           <div class="actions">
-            <a class="btn btn-orange" href="/contact.html">ابدأ مع قيدآب</a>
-            <a class="btn btn-ghost" href="/guide.html">شاهد الأوامر</a>
+            <a class="btn btn-orange" href="/contact.html">ابدأ تجربتك المجانية</a>
+            <a class="btn btn-line" href="/guide.html">شاهد الأوامر</a>
           </div>
-          <p class="hero-note">للمقاولين وشركات التنفيذ الهندسي الذين يديرون أكثر من مشروع لأكثر من عميل.</p>
+          <ul class="hero-points">
+            <li><span class="ico ico-check" aria-hidden="true"></span>لا يحتاج الموظف إلى تطبيق</li>
+            <li><span class="ico ico-check" aria-hidden="true"></span>تجربة مجانية 7 أيام</li>
+            <li><span class="ico ico-check" aria-hidden="true"></span>تقارير إكسل على بريدك</li>
+          </ul>
         </div>
-        <div class="demo" aria-label="مثال: رسالة تتحول إلى قيد">
-          <div class="chat">
-            <div class="chat-head"><span class="mark" aria-hidden="true"></span><div>قيدآب<span>مشروع المعادي</span></div></div>
-            <div class="seq">
-              <div class="bubble me">نقل 300</div>
-              <div class="bubble bot"><b>قيد رقم 20</b>
-                <ul class="rows"><li><span>المشروع</span><span>المعادي</span></li><li><span>المبلغ</span><span class="num">300 ج.م</span></li><li><span>التاريخ</span><span class="num">09/12/2026</span></li></ul>
-                أي بند تقصد؟</div>
-              <div class="choices"><span class="pick">نقل الحمولة</span><span>تنقلات</span></div>
-              <div class="bubble bot"><span class="done">✓ سُجّل القيد رقم 20</span><br>نقل الحمولة: <span class="num">300</span> ج.م</div>
+        <div class="hero-visual" aria-label="مثال: رسالة تتحول إلى قيد">
+          <div class="device">
+            <div class="screen">
+              <div class="chat-head"><span class="mark" aria-hidden="true"></span><div>قيدآب<span>مشروع المعادي</span></div></div>
+              <div class="chat-body seq">
+                <div class="bubble me">نقل 300</div>
+                <div class="bubble bot"><b>قيد رقم 20</b>
+                  <ul class="rows"><li><span>المشروع</span><span>المعادي</span></li><li><span>المبلغ</span><span class="num">300 ج.م</span></li><li><span>التاريخ</span><span class="num">09/12/2026</span></li></ul>
+                  أي بند تقصد؟</div>
+                <div class="choices"><span class="pick">نقل الحمولة</span><span>تنقلات</span></div>
+                <div class="bubble bot"><span class="done">✓ سُجّل القيد رقم 20</span><br>نقل الحمولة: <span class="num">300</span> ج.م</div>
+              </div>
             </div>
           </div>
           <div class="ledger">
             <h3><span>قيود المعادي اليوم</span><span>ج.م</span></h3>
             <table>
-              <tr><td>#19 مواصلات</td><td class="num neg">(150)</td></tr>
-              <tr class="new"><td>#20 نقل الحمولة</td><td class="num neg">(300)</td></tr>
-              <tr class="total"><td>منصرف اليوم</td><td class="num">450</td></tr>
+              <tr><td>#19 مواصلات</td><td class="neg">(150)</td></tr>
+              <tr class="new"><td>#20 نقل الحمولة</td><td class="neg">(300)</td></tr>
+              <tr class="total"><td>منصرف اليوم</td><td>450</td></tr>
             </table>
           </div>
         </div>
       </div>
     </section>
 
+    <section class="services" aria-label="ما يقدمه قيدآب">
+      <div class="wrap">
+        <div class="grid">
+          <a class="service" href="/features.html#whatsapp"><span class="ico ico-chat" aria-hidden="true"></span><h3>القيود من واتساب</h3><p>البند والمبلغ برسالة، بالفصحى أو باللهجة.</p></a>
+          <a class="service" href="/features.html#app"><span class="ico ico-phone" aria-hidden="true"></span><h3>تطبيق المدير</h3><p>لوحة لكل مشروع، وصلاحيات لكل موظف.</p></a>
+          <a class="service" href="/features.html#reports"><span class="ico ico-mail" aria-hidden="true"></span><h3>تقارير بالبريد</h3><p>يومية وأسبوعية وشهرية، مع ملف إكسل.</p></a>
+          <a class="service" href="/features.html#pnl"><span class="ico ico-chart" aria-hidden="true"></span><h3>الأرباح والخسائر</h3><p>لمشروع واحد أو لكل المشاريع، بطريقة محاسبية.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="site">
+      <div class="wrap split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1620082691363-8283e2f7bf61?auto=format&fit=crop&w=1100&q=70" alt="مهندس بخوذة في موقع العمل يكتب على هاتفه" loading="lazy" width="1100" height="935">
+          <div class="badge"><span class="ico ico-clock" aria-hidden="true"></span><div><b>القيد لحظة الدفع</b><span>من الموقع، بلا انتظار نهاية اليوم</span></div></div>
+        </div>
+        <div>
+          <p class="kicker">من الموقع إلى الحسابات</p>
+          <h2 id="site">المصروف يُسجَّل حيث يُدفع</h2>
+          <p class="lead">مهندس الموقع والمشرف يرسلان المصروف من هواتفهما في المحادثة التي يستخدمانها كل يوم. والمدير يرى الرصيد محدّثًا في التطبيق دون أن يسأل أحدًا.</p>
+          <ul class="checks">
+            <li>لا يُحفظ قيد قبل زر «تأكيد»، وإن احتمل الكلام أكثر من بند يسألك أيها تقصد</li>
+            <li>كل قيد برقمه وتاريخه وبنده ومن أدخله، وكل تعديل محفوظ في سجله</li>
+            <li>الأرقام التي يضيفها المدير فقط تستطيع التسجيل</li>
+          </ul>
+          <div class="actions"><a class="btn btn-petrol" href="/features.html">كل المزايا</a></div>
+        </div>
+      </div>
+    </section>
+
     <section class="band band-orange" aria-labelledby="how">
       <div class="wrap">
-        <div class="band-head"><h2 id="how">كيف يعمل</h2><p>ثلاث خطوات، والعمل كله من محادثة واتساب التي يعرفها كل من في الموقع.</p></div>
+        <div class="band-head center"><p class="kicker">كيف يعمل</p><h2 id="how">ثلاث خطوات، والعمل كله من واتساب</h2></div>
         <ol class="steps">
           <li><h3>اكتب ما صرفت أو استلمت</h3><p>البند ثم المبلغ مثل <code>كهرباء 1500</code>، أو بأسلوبك: <code>استلمت من العميل 10000</code>. وتاريخ سابق أو عدة قيود في رسالة واحدة.</p></li>
           <li><h3>أكّد بضغطة زر</h3><p>يعرض قيدآب القيد برقمه ومشروعه وبنده قبل حفظه. وإن احتمل الكلام أكثر من بند يسألك أيها تقصد، فلا يُسجَّل شيء خطأ.</p></li>
@@ -45,12 +83,13 @@
       </div>
     </section>
 
-    <section class="band on-light" aria-labelledby="what">
+    <section class="band band-wash" aria-labelledby="what">
       <div class="wrap">
-        <div class="band-head"><h2 id="what">كل ما يحتاجه حساب المشروع</h2><p>من القيد الأول حتى قائمة الأرباح والخسائر، والأرقام نفسها في واتساب والتطبيق والبريد.</p></div>
+        <div class="band-head center"><p class="kicker">المزايا</p><h2 id="what">كل ما يحتاجه حساب المشروع</h2><p>من القيد الأول حتى قائمة الأرباح والخسائر، والأرقام نفسها في واتساب والتطبيق والبريد.</p></div>
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-chat" aria-hidden="true"></span></span>
             <h3>واتساب يفهم طريقتك في الكلام</h3>
             <p>لا صيغة صارمة تحفظها. يفهم قيدآب الفصحى واللهجات والأرقام بالكلمات، ويعرف مفردات المقاولات: «اسمنت» خامات مباني، و«سباك» سباكة، و«شاي» نثريات.</p>
             <ul><li>تعديل القيد وحذفه والتراجع عن آخر قيودك</li><li>فتح المشاريع وإغلاقها والانتقال بينها برسالة</li><li>وإن لم يفهم رسالتك يعرض عليك خيارات بدل رد لا علاقة له بها</li></ul>
@@ -62,6 +101,7 @@
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-chart" aria-hidden="true"></span></span>
             <h3>الأرباح والخسائر بطريقة محاسبية</h3>
             <p>قائمة على الأساس النقدي: الإيرادات المحصّلة، وتكلفة الإيرادات حسب التصنيف، ومجمل الربح، ثم المصروفات العامة كإيجار المكتب والرواتب الإدارية، وصافي الربح وهامشه.</p>
             <ul><li>لمشروع واحد أو لكل المشاريع، شهريًا أو ربعيًا أو سنويًا</li><li>مؤشرات العقد: المحصّل والمتبقي والمصروف من قيمة العقد</li><li>ملف PDF للطباعة، أو إرسال القائمة إلى بريدك</li></ul>
@@ -81,6 +121,7 @@
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-users" aria-hidden="true"></span></span>
             <h3>تطبيق للمدير، وصلاحيات لكل موظف</h3>
             <p>لوحة لكل مشروع، وقائمة القيود بالتاريخ والنوع، وتعديل القيد مع سجل يحفظ كل إضافة وتعديل وحذف بوقتها ومن قام بها.</p>
             <ul><li>المدير يضيف الموظفين ويحدد مشاريع كل منهم وصلاحياته</li><li>البنود الرئيسية والفرعية تُدار من التطبيق</li><li>المحذوف يبقى في السجل ويسترجعه المدير</li></ul>
@@ -95,26 +136,51 @@
             </div>
           </div>
         </div>
-
-        <div class="actions"><a class="btn btn-petrol" href="/features.html">كل المزايا</a></div>
       </div>
     </section>
 
-    <section class="band band-light" aria-labelledby="who">
+    <section class="band" aria-labelledby="who">
       <div class="wrap">
-        <div class="band-head"><h2 id="who">لمن صُمّم قيدآب</h2></div>
-        <div class="who">
-          <div><h3>المقاول</h3><p>يعرف في أي لحظة رصيد كل مشروع والمصروف من قيمة العقد، دون انتظار كشف آخر الشهر.</p></div>
-          <div><h3>مهندس الموقع</h3><p>يسجّل المصروف لحظة دفعه من هاتفه برسالة، ولا يحتاج إلى تطبيق ولا إلى تدريب.</p></div>
-          <div><h3>المحاسب</h3><p>يستلم قيودًا مرقمة بتاريخها وبندها ومن أدخلها، وتقارير إكسل جاهزة للمراجعة.</p></div>
+        <div class="band-head center"><p class="kicker">لمن صُمّم قيدآب</p><h2 id="who">لكل من يلمس أموال المشروع</h2></div>
+        <div class="cards">
+          <article class="card"><img src="https://images.unsplash.com/photo-1543965860-82ed7d542cc4?auto=format&fit=crop&w=800&q=70" alt="رجل أعمال يتابع هاتفه في المدينة" loading="lazy" width="800" height="500">
+            <div class="body"><span class="ico-tile"><span class="ico ico-chart" aria-hidden="true"></span></span><h3>المقاول وصاحب الشركة</h3><p>يعرف في أي لحظة رصيد كل مشروع والمصروف من قيمة العقد، دون انتظار كشف آخر الشهر.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=70" alt="فريق عمل بخوذات في موقع إنشاء" loading="lazy" width="800" height="500">
+            <div class="body"><span class="ico-tile"><span class="ico ico-helmet" aria-hidden="true"></span></span><h3>مهندس الموقع والمشرف</h3><p>يسجّل المصروف لحظة دفعه من هاتفه برسالة، ولا يحتاج إلى تطبيق ولا إلى تدريب.</p></div></article>
+          <article class="card"><img src="https://images.unsplash.com/photo-1775163024488-e88e4a71179f?auto=format&fit=crop&w=800&q=70" alt="مراجعة أوراق مالية على مكتب" loading="lazy" width="800" height="500">
+            <div class="body"><span class="ico-tile"><span class="ico ico-calc" aria-hidden="true"></span></span><h3>المحاسب</h3><p>يستلم قيودًا مرقمة بتاريخها وبندها ومن أدخلها، وتقارير إكسل جاهزة للمراجعة.</p></div></article>
         </div>
       </div>
     </section>
 
-    <section class="band band-petrol" aria-labelledby="start">
-      <div class="wrap cta">
-        <div><h2 id="start">جاهز لتسجيل أول قيد؟</h2><p class="lead">راسلنا ونجهّز حسابك ومشاريعك لتبدأ من واتساب.</p></div>
-        <div class="actions"><a class="btn btn-orange" href="/contact.html">تواصل معنا</a><a class="btn btn-ghost" href="/download.html">تحميل التطبيق</a></div>
+    <section class="band band-petrol" aria-labelledby="price">
+      <div class="wrap split">
+        <div>
+          <p class="kicker">الأسعار</p>
+          <h2 id="price">سعر واحد واضح، وتجربة مجانية قبل الدفع</h2>
+          <p class="lead" style="color:rgba(255,255,255,.88)">ابدأ بالباقة الأساسية لمدير وموظفين اثنين، وأضف من تحتاج من المستخدمين متى احتجت.</p>
+          <ul class="checks">
+            <li>7 أيام مجانية بكل المزايا</li>
+            <li>كل مستخدم إضافي بـ <span dir="ltr">3$</span> شهريًا</li>
+            <li>نسخة احتياطية أسبوعية بكل قيودك على بريدك</li>
+          </ul>
+        </div>
+        <div class="plan main">
+          <span class="tag">الأكثر مناسبة للبداية</span>
+          <h3>الباقة الأساسية</h3>
+          <p class="sub">مدير + موظفان</p>
+          <div class="price"><b>10$</b><span>شهريًا</span></div>
+          <ul class="checks"><li>القيود من واتساب والتطبيق</li><li>التقارير بالبريد والأرباح والخسائر</li><li>الصلاحيات وسجل التعديلات</li></ul>
+          <a class="btn btn-orange" href="/pricing.html">تفاصيل الأسعار</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-photo photo" style="--img:url('https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?auto=format&fit=crop&w=2000&q=70')" aria-labelledby="start">
+      <div class="wrap">
+        <h2 id="start">جاهز لتسجيل أول قيد من موقع العمل؟</h2>
+        <p class="lead">راسلنا ونجهّز حسابك ومشاريعك وموظفيك، لتبدأ من واتساب في اليوم نفسه الذي يصلك فيه الحساب.</p>
+        <div class="actions"><a class="btn btn-orange" href="/contact.html">ابدأ تجربتك المجانية</a><a class="btn btn-line" href="/download.html">تحميل التطبيق</a></div>
       </div>
     </section>
 
@@ -123,11 +189,12 @@
       <div class="wrap"><h1>المزايا</h1><p class="lead">كل ما في قيدآب، من الرسالة الأولى حتى قائمة الأرباح والخسائر.</p></div>
     </section>
 
-    <section class="band on-light">
+    <section class="band">
       <div class="wrap">
         <div class="feature">
           <div>
-            <h2>القيود من واتساب</h2>
+            <span class="ico-tile"><span class="ico ico-chat" aria-hidden="true"></span></span>
+            <h2 id="whatsapp">القيود من واتساب</h2>
             <p>يسجّل الموظف المصروف لحظة دفعه، من هاتفه، في المحادثة التي يستخدمها كل يوم.</p>
             <ul>
               <li>البند ثم المبلغ، أو جملة كاملة بأسلوبه: «استلمت من العميل 10000»، «دفعت للسباك ألفين امبارح»</li>
@@ -147,6 +214,7 @@
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-helmet" aria-hidden="true"></span></span>
             <h2>المشاريع وقيمة العقد</h2>
             <p>لكل عميل مشروع بحساباته المستقلة، ولكل مستخدم مشروع نشط تُسجَّل فيه رسائله.</p>
             <ul>
@@ -169,7 +237,8 @@
 
         <div class="feature">
           <div>
-            <h2>الأرباح والخسائر</h2>
+            <span class="ico-tile"><span class="ico ico-chart" aria-hidden="true"></span></span>
+            <h2 id="pnl">الأرباح والخسائر</h2>
             <p>قائمة على الأساس النقدي، مرتبة كما يرتبها المحاسب، ولكل بند رئيسي تصنيف محاسبي يحدده المدير.</p>
             <ul>
               <li>الإيرادات، وتكلفة الإيرادات حسب التصنيف: مواد، مصنعيات وعمالة، مقاولو باطن، معدات ونقل</li>
@@ -191,6 +260,7 @@
 
         <div class="feature">
           <div>
+            <span class="ico-tile"><span class="ico ico-calc" aria-hidden="true"></span></span>
             <h2>المصروفات العامة</h2>
             <p>حساب عام ثابت لما لا يخص مشروعًا بعينه، يظهر في الأرباح والخسائر بجانب المشاريع.</p>
             <ul>
@@ -205,11 +275,12 @@
       </div>
     </section>
 
-    <section class="band band-light">
+    <section class="band band-wash">
       <div class="wrap">
         <div class="feature">
           <div>
-            <h2>التطبيق والصلاحيات</h2>
+            <span class="ico-tile"><span class="ico ico-users" aria-hidden="true"></span></span>
+            <h2 id="app">التطبيق والصلاحيات</h2>
             <p>تطبيق أندرويد للمدير والموظفين، يدخلون إليه برمز يصلهم على واتساب.</p>
             <ul>
               <li>لوحة المشروع: قيمة العقد والوارد والمنصرف وصافي النقد وأعلى البنود صرفًا</li>
@@ -229,7 +300,8 @@
 
         <div class="feature">
           <div>
-            <h2>التقارير بالبريد</h2>
+            <span class="ico-tile"><span class="ico ico-mail" aria-hidden="true"></span></span>
+            <h2 id="reports">التقارير بالبريد</h2>
             <p>تصل تلقائيًا في مواعيدها، ويطلبها المدير من التطبيق متى شاء لأي مشروع وأي فترة.</p>
             <ul>
               <li>اليومي كل مساء، والأسبوعي يوم السبت، والشهري أول كل شهر، والربع والنصف سنوي والسنوي</li>
@@ -249,10 +321,62 @@
       </div>
     </section>
 
-    <section class="band band-orange">
-      <div class="wrap cta">
+    <section class="cta-photo photo" style="--img:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=2000&q=70')">
+      <div class="wrap">
         <h2>اطلب حسابك وابدأ من واتساب</h2>
-        <div class="actions"><a class="btn btn-petrol" href="/contact.html">تواصل معنا</a><a class="btn btn-ghost" href="/guide.html">دليل الأوامر</a></div>
+        <p class="lead">سبعة أيام مجانية بكل المزايا، على مشاريعك الحقيقية.</p>
+        <div class="actions"><a class="btn btn-orange" href="/contact.html">ابدأ تجربتك المجانية</a><a class="btn btn-line" href="/guide.html">دليل الأوامر</a></div>
+      </div>
+    </section>
+
+<!-- page: pricing | title: الأسعار | قيدآب | description: أسعار قيدآب المبدئية: الباقة الأساسية لمدير وموظفين اثنين بـ 10 دولارات شهريًا، وكل مستخدم إضافي بـ 3 دولارات، مع تجربة مجانية 7 أيام. -->
+    <section class="page-head">
+      <div class="wrap"><h1>الأسعار</h1><p class="lead">سعر واحد واضح، وتجربة مجانية 7 أيام بكل المزايا قبل أي دفع.</p></div>
+    </section>
+
+    <section class="band band-wash">
+      <div class="wrap">
+        <div class="plans">
+          <div class="plan main">
+            <span class="tag">تجربة مجانية 7 أيام</span>
+            <h3>الباقة الأساسية</h3>
+            <p class="sub">لحساب شركة واحدة: مدير + موظفان</p>
+            <div class="price"><b>10$</b><span>شهريًا</span></div>
+            <ul class="checks">
+              <li>تسجيل القيود من واتساب بأسلوبك، مع التأكيد قبل الحفظ</li>
+              <li>تطبيق أندرويد: لوحة المشروع، والقيود، وسجل التعديلات</li>
+              <li>المشاريع وقيمة العقد والحساب العام للمصروفات العامة</li>
+              <li>التقارير اليومية والأسبوعية والشهرية بالبريد مع ملف إكسل</li>
+              <li>قائمة الأرباح والخسائر لمشروع أو لكل المشاريع</li>
+              <li>الصلاحيات لكل موظف، ونسخة احتياطية أسبوعية</li>
+            </ul>
+            <a class="btn btn-orange" href="/contact.html">ابدأ تجربتك المجانية</a>
+          </div>
+          <div class="plan">
+            <h3>مستخدم إضافي</h3>
+            <p class="sub">مدير أو موظف فوق الثلاثة الأوائل</p>
+            <div class="price"><b>3$</b><span>شهريًا لكل مستخدم</span></div>
+            <ul class="checks">
+              <li>يضيفه المدير من التطبيق برقم واتساب</li>
+              <li>بالصلاحيات والمشاريع التي يحددها المدير</li>
+              <li>يسجّل من واتساب ويدخل التطبيق مثل باقي المستخدمين</li>
+            </ul>
+            <a class="btn btn-line-dark" href="/contact.html">اسأل عن حسابك</a>
+          </div>
+        </div>
+        <p class="plan-note">الأسعار مبدئية بالدولار الأمريكي قبل الإطلاق الرسمي، وقد تتغير. تُرسل إليك تفاصيل الدفع عند فتح الحساب.</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="band-head center"><p class="kicker">أسئلة الاشتراك</p><h2>قبل أن تبدأ</h2></div>
+        <div class="faqs">
+          <details class="faq"><summary>ماذا يحدث بعد انتهاء التجربة المجانية؟</summary><p>يستمر الحساب بعد الدفع دون أن يتغير شيء في بياناتك أو مشاريعك. وإن لم تكمل الاشتراك يتوقف الحساب، وتبقى بياناتك محفوظة المدة المذكورة أدناه.</p></details>
+          <details class="faq"><summary>ماذا لو تأخر الدفع؟</summary><p>هناك مهلة 3 أيام تصلك فيها رسالة تذكير كل يوم، ثم يتوقف الحساب حتى يتم الدفع.</p></details>
+          <details class="faq"><summary>ماذا يحدث لبياناتي إن أوقفت الاشتراك أو ألغيته؟</summary><p>تُحفظ بياناتك 60 يومًا من تاريخ الإيقاف أو الإلغاء، ويمكنك العودة خلالها دون أن تفقد شيئًا. بعد انتهاء المدة تُحذف نهائيًا.</p></details>
+          <details class="faq"><summary>هل يحتاج كل موظف إلى اشتراك؟</summary><p>الباقة الأساسية تشمل المدير وموظفين اثنين. وكل مدير أو موظف إضافي بـ <span dir="ltr">3$</span> شهريًا.</p></details>
+        </div>
       </div>
     </section>
 
@@ -261,7 +385,7 @@
       <div class="wrap"><h1>دليل الأوامر</h1><p class="lead">اكتب بأسلوبك: هذه أمثلة، والنظام يفهم صيغًا كثيرة غيرها. وإن لم يفهم رسالتك يعرض عليك خيارات لتختار منها.</p></div>
     </section>
 
-    <section class="prose">
+    <section class="prose band-wash">
       <div class="wrap guide">
         <div class="guide-row"><h3>تسجيل قيد</h3><div><div class="say"><code>نقل 300</code><code>مصنعية كهرباء 800 الأسطى حسن</code></div><p>البند ثم المبلغ، وما بعد المبلغ ملاحظة. يظهر القيد برقمه لتضغط «تأكيد».</p></div></div>
         <div class="guide-row"><h3>بأسلوبك</h3><div><div class="say"><code>استلمت من العميل 10000</code><code>دفعت للسباك ألفين امبارح</code><code>شريت اسمنت ب 4500</code></div><p>الفعل يحدد الاتجاه: استلمت وارد، ودفعت وشريت مصروف. والأرقام بالكلمات مفهومة.</p></div></div>
@@ -281,8 +405,8 @@
       <div class="wrap"><h1>الأسئلة الشائعة</h1></div>
     </section>
 
-    <section class="prose">
-      <div class="wrap">
+    <section class="prose band-wash">
+      <div class="wrap faqs">
         <details class="faq"><summary>كيف أبدأ؟</summary><p>راسلنا من صفحة التواصل، فنجهّز حسابك ونضيفك مديرًا. بعدها تضيف موظفيك ومشاريعك من التطبيق، ويرسل كل مستخدم «مساعدة» إلى رقم قيدآب على واتساب ليبدأ.</p></details>
         <details class="faq"><summary>هل يحتاج الموظف إلى تثبيت تطبيق؟</summary><p>لا. تسجيل القيود كله من واتساب. التطبيق للمدير ولمن يحتاج متابعة القيود والتقارير.</p></details>
         <details class="faq"><summary>من يستطيع التسجيل في حساباتي؟</summary><p>الأرقام التي يضيفها المدير فقط. رسائل أي رقم آخر لا تُعالج ولا يُرد عليها، وكل موظف يرى مشاريعه ويعمل بالصلاحيات التي يحددها المدير.</p></details>
@@ -310,7 +434,7 @@
             <li>افتح التطبيق، واختر دولتك واكتب رقمك المسجَّل دون الصفر في أوله.</li>
             <li>أرسل «رمز» إلى رقم قيدآب على واتساب، واكتب الرمز الذي يصلك. الرمز صالح 10 دقائق ولمرة واحدة.</li>
           </ol>
-          <div class="actions"><a class="btn btn-orange" href="https://github.com/qaidapp/qaidapp-android/releases/latest">تحميل أحدث نسخة</a></div>
+          <div class="actions"><a class="btn btn-orange" href="https://github.com/qaidapp/qaidapp-android/releases/latest"><span class="ico ico-download" aria-hidden="true"></span>تحميل أحدث نسخة</a></div>
         </div>
         <aside class="side">
           <h3>قبل التحميل</h3>
@@ -325,14 +449,16 @@
       <div class="wrap"><h1>تواصل معنا</h1><p class="lead">لفتح حساب لشركتك، أو لسؤال عن النظام، أو للدعم.</p></div>
     </section>
 
-    <section class="prose">
+    <section class="prose band-wash">
       <div class="wrap contact">
         <div>
+          <span class="ico-tile"><span class="ico ico-users" aria-hidden="true"></span></span>
           <h2>فتح حساب</h2>
           <p>أرسل لنا اسم الشركة، واسم المدير ورقم واتساب الخاص به، وعدد المشاريع والموظفين تقريبًا. نجهّز الحساب ونرسل لك خطوات البدء.</p>
           <div class="actions"><a class="btn btn-orange" href="mailto:qaidapp.ai@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%AD%D8%B3%D8%A7%D8%A8%20%D9%82%D9%8A%D8%AF%D8%A2%D8%A8">أرسل طلب الحساب</a></div>
         </div>
         <div>
+          <span class="ico-tile"><span class="ico ico-mail" aria-hidden="true"></span></span>
           <h2>الدعم والاستفسارات</h2>
           <p>راسلنا على <a href="mailto:qaidapp.ai@gmail.com">qaidapp.ai@gmail.com</a>.</p>
           <p>إن كنت مستخدمًا مسجَّلًا، أرسل «مساعدة» إلى رقم قيدآب على واتساب لترى كل الأوامر.</p>
@@ -345,7 +471,7 @@
       <div class="wrap"><h1>سياسة الخصوصية</h1><p class="updated">آخر تحديث: 10/12/2026</p></div>
     </section>
 
-    <section class="prose">
+    <section class="prose narrow">
       <div class="wrap">
         <h2>من نحن</h2>
         <p>قيدآب نظام لمتابعة التدفق النقدي للمشاريع الهندسية عبر واتساب وتطبيق أندرويد، يستخدمه مدير الحساب والمستخدمون الذين يضيفهم.</p>
@@ -374,7 +500,7 @@
       <div class="wrap"><h1>شروط الاستخدام</h1><p class="updated">آخر تحديث: 10/12/2026</p></div>
     </section>
 
-    <section class="prose">
+    <section class="prose narrow">
       <div class="wrap">
         <h2>استخدام النظام</h2>
         <p>قيدآب أداة لتسجيل القيود المالية للمشاريع ومتابعتها. يستخدمه مدير الحساب والمستخدمون الذين يضيفهم، كلٌّ بالصلاحيات التي يحددها المدير.</p>
@@ -394,5 +520,5 @@
 <!-- page: 404 | title: الصفحة غير موجودة | قيدآب | description: الصفحة المطلوبة غير موجودة في موقع قيدآب. -->
     <section class="page-head">
       <div class="wrap"><h1>الصفحة غير موجودة</h1><p class="lead">ربما تغيّر رابطها. ابدأ من الرئيسية أو من دليل الأوامر.</p>
-        <div class="actions"><a class="btn btn-orange" href="/">الرئيسية</a><a class="btn btn-ghost" href="/guide.html">دليل الأوامر</a></div></div>
+        <div class="actions"><a class="btn btn-orange" href="/">الرئيسية</a><a class="btn btn-line" href="/guide.html">دليل الأوامر</a></div></div>
     </section>
