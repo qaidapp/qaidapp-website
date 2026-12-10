@@ -467,7 +467,7 @@
       </div>
     </section>
 
-<!-- page: privacy | title: Privacy policy | QaidApp | description: How QaidApp collects, uses and keeps data, and how to ask for its deletion. -->
+<!-- page: privacy | title: Privacy policy | QaidApp | description: How QaidApp collects, uses and keeps data, including voice messages, who processes it, and how to ask for its deletion. -->
     <section class="page-head">
       <div class="wrap"><h1>Privacy policy</h1><p class="updated">Last updated: 10 December 2026</p></div>
     </section>
@@ -479,18 +479,38 @@
         <h2>Data we collect</h2>
         <ul>
           <li>Registered users' names and phone numbers, and their email if the manager adds it.</li>
-          <li>Messages sent to the QaidApp WhatsApp number from registered numbers.</li>
+          <li>Text and voice messages sent to the QaidApp WhatsApp number from registered numbers, and the buttons tapped on our replies.</li>
           <li>The financial entries they produce: item, amount, date, project and notes, with their edit history.</li>
           <li>Project details: name, owner, location and contract value.</li>
+          <li>App sign-ins with codes sent on WhatsApp. We do not store the code itself, only a hashed fingerprint of it that expires within 10 minutes.</li>
+        </ul>
+        <h2>Voice messages</h2>
+        <ul>
+          <li>When a registered user sends a voice message (up to 60 seconds), we download it from WhatsApp and send it to OpenAI only to turn it into text.</li>
+          <li>We do not store the recording in QaidApp. Only the resulting text is kept in the message log, as text messages are.</li>
+          <li>The text is shown to the sender before anything happens, and no entry is recorded and no command runs until they tap Confirm.</li>
+          <li>OpenAI processes the recording through its API, does not use API data to train its models by default, and may keep it for a limited time to monitor abuse under its own policy.</li>
+          <li>Anyone who prefers not to use this can keep to text messages: every command is available in writing.</li>
         </ul>
         <h2>How we use it</h2>
-        <p>To record entries, calculate balances and profit and loss, send reports to the manager or the user who requests them, and send app sign-in codes. We do not use it for advertising or sell it, and we share it only with the service providers needed to run the system: Meta's WhatsApp platform, the database service and the email service.</p>
+        <p>To record entries, calculate balances and profit and loss, send reports to the manager or the user who requests them, and send app sign-in codes. We do not use it for advertising or sell it.</p>
+        <h2>Service providers</h2>
+        <p>We share data only with the service providers needed to run the system, each within its own task:</p>
+        <ul>
+          <li>Meta (WhatsApp Business Platform): receiving messages and sending replies.</li>
+          <li>Supabase: the database and the system's functions.</li>
+          <li>OpenAI: turning voice messages into text.</li>
+          <li>Google (Gmail): sending reports by email.</li>
+          <li>Cloudflare: hosting this website and forwarding the contact email.</li>
+        </ul>
         <h2>Messages from unregistered numbers</h2>
-        <p>They are ignored; their content is not processed and they get no reply.</p>
+        <p>They are ignored; their content is not processed and they get no reply. Voice messages from them are not downloaded or sent to any service.</p>
         <h2>Retention and deletion</h2>
-        <p>We keep data while the account is in use. The manager can ask us to delete a user's data, a project's data or all data by writing to the address below, and deletion is done within 30 days.</p>
+        <p>We keep data while the account is in use. The manager can ask us to delete a user's data, a project's data or all data by writing to the address below, and deletion is done within 30 days. Any user can ask for a copy of their data, or for it to be corrected, the same way.</p>
         <h2>Security</h2>
-        <p>Data is kept in a protected database, each user reaches only what their permissions allow, and every change to an entry is recorded with the name of who made it.</p>
+        <p>Data is kept in a protected database, each user reaches only what their permissions allow, and every change to an entry is recorded with the name of who made it. Keys for outside services are kept as secrets on the server and never reach the app.</p>
+        <h2>Changes to this policy</h2>
+        <p>Any change is published on this page, with the date of the latest update at the top.</p>
         <h2>Contact</h2>
         <p>For any privacy question: <a href="mailto:info@qaidapp.com">info@qaidapp.com</a></p>
       </div>
