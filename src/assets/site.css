@@ -31,7 +31,7 @@ html[lang="en"] { --body: "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sa
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--head-h) + 16px); }
 body { margin: 0; font-family: var(--body); font-size: 17px; line-height: 1.75; color: var(--petrol-ink); background: var(--paper); -webkit-font-smoothing: antialiased; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 4px; }
 .wrap { width: min(var(--wrap), 100% - 40px); margin-inline: auto; }
