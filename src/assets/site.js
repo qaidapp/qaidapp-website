@@ -7,3 +7,10 @@ if (btn && nav) {
     btn.setAttribute("aria-expanded", String(open));
   });
 }
+// a shadow under the header once the page scrolls
+const head = document.querySelector(".site-head");
+if (head) {
+  const mark = () => head.classList.toggle("scrolled", window.scrollY > 8);
+  mark();
+  window.addEventListener("scroll", mark, { passive: true });
+}
