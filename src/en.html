@@ -2,6 +2,7 @@
     <section class="hero photo" style="--img:url('https://images.unsplash.com/photo-1599995903128-531fc7fb694b?auto=format&fit=crop&w=2000&q=70')">
       <div class="wrap">
         <div>
+          <a class="new-pill" href="#voice"><span class="tag">New</span>A voice assistant you ask, and it answers aloud</a>
           <p class="kicker">Bookkeeping for engineering projects</p>
           <h1>One WhatsApp message, typed or spoken, becomes an entry in your project's books</h1>
           <p class="lead">Type or say “<bdi lang="ar">نقل 300</bdi>” (transport 300) or “<bdi lang="ar">دفعت للسباك ألفين امبارح</bdi>” (I paid the plumber 2,000 yesterday), and QaidApp reads the item, the amount and the date, then records it in the project once you tap Confirm. Balances, reports and profit are ready whenever you ask.</p>
@@ -12,7 +13,7 @@
           <ul class="hero-points">
             <li><span class="ico ico-check" aria-hidden="true"></span>No app needed for employees</li>
             <li><span class="ico ico-check" aria-hidden="true"></span>7-day free trial</li>
-            <li><span class="ico ico-check" aria-hidden="true"></span>Typed or by voice, in Arabic</li>
+            <li><span class="ico ico-check" aria-hidden="true"></span>Typed or by voice, and it can answer by voice</li>
           </ul>
         </div>
         <div class="hero-visual" aria-label="Example: a message becomes an entry">
@@ -55,23 +56,25 @@
     <section class="band band-petrol voice-band" id="voice" aria-labelledby="voice-h">
       <div class="wrap split">
         <div>
-          <p class="kicker">New: entries by voice</p>
-          <h2 id="voice-h">Say it, and QaidApp writes the entry</h2>
-          <p class="lead">On site with your hands full? Record a WhatsApp voice note the way you talk: “<bdi lang="ar">دفعت للسباك ألفين امبارح</bdi>” (I paid the plumber 2,000 yesterday). QaidApp turns it into text, shows you what it heard with the full entry, and records nothing until you tap Confirm.</p>
-          <ol class="voice-steps">
-            <li><b>Record a voice note</b><span>Up to 60 seconds, in dialect or standard Arabic, with numbers as you say them.</span></li>
-            <li><b>Check what QaidApp heard</b><span>The reply starts with “🎙️ Heard: …”, then the entry with its number, item, amount and date.</span></li>
-            <li><b>Tap Confirm</b><span>One tap confirms the text and the entry together. Other commands, such as the balance, are shown to you before they run.</span></li>
-          </ol>
-          <div class="actions"><a class="btn btn-orange" href="/en/features.html#voice">Voice entries in detail</a></div>
+          <p class="kicker">New: the voice assistant</p>
+          <h2 id="voice-h">Talk to your project accounts, and hear them answer</h2>
+          <p class="lead">QaidApp no longer just writes down what you say. Ask it about your figures, or dictate the whole day's spending in one voice note, and it answers in a clear voice while you are on site, male or female as you choose. No entry is saved before you confirm it.</p>
+          <ul class="voice-feats">
+            <li><b>Ask about your figures</b><span>“<bdi lang="ar">كم صرفنا على السباكة في الشروق هذا الشهر؟</bdi>” (how much did we spend on plumbing at Shorouk this month?) gets the amount, the number of entries and the largest items, for one project or all, today, yesterday, this week or this month.</span></li>
+            <li><b>The day's summary in one message</b><span>Plumbing 2,000, then transport 500, then haulage 1,200: three entries confirmed with one tap.</span></li>
+            <li><b>It answers by voice</b><span>Always, only when you send a voice note, or in text as before. Switch with “<bdi lang="ar">الرد بالصوت</bdi>” or in the app.</span></li>
+            <li><b>Confirm or correct by speaking</b><span>“<bdi lang="ar">تمام</bdi>” (OK) saves the entry, “<bdi lang="ar">لا، التنقلات ألف وخمسمية</bdi>” (no, transport 1,500) fixes it before saving, and “<bdi lang="ar">إلغاء</bdi>” cancels it.</span></li>
+            <li><b>Alerts for large entries</b><span>A voice entry from an employee above the limit the manager sets reaches the manager at once, with the words the system heard.</span></li>
+          </ul>
+          <div class="actions"><a class="btn btn-orange" href="/en/features.html#voice">The voice assistant in detail</a><a class="btn btn-line" href="/en/guide.html#voice">Voice command examples</a></div>
         </div>
-        <div class="exhibit voice-demo" aria-label="Example: a voice note becomes an entry">
-          <div class="cap">A voice note from the site</div>
-          <div class="bubble me voice" aria-label="A 3-second voice note"><span class="play" aria-hidden="true"></span><span class="wave" aria-hidden="true"></span><span class="dur">0:03</span></div>
-          <div class="bubble bot" style="max-width:100%"><span class="heard">🎙️ Heard: “<bdi lang="ar">دفعت للسباك ألفين امبارح</bdi>”</span><b>Entry 31</b>
-            <ul class="rows"><li><span>Project</span><span>Maadi</span></li><li><span>Item</span><span>Plumbing labour</span></li><li><span>Amount</span><span class="num">EGP 2,000</span></li><li><span>Date</span><span class="num">09/12/2026</span></li></ul></div>
-          <div class="choices" style="max-width:100%"><span class="pick">Confirm: plumbing</span><span>Cancel</span></div>
-          <div class="bubble bot" style="max-width:100%"><span class="done">✓ Entry 31 recorded</span></div>
+        <div class="exhibit voice-demo" aria-label="Example: a spoken question and a spoken answer">
+          <div class="cap">A spoken question from the site</div>
+          <div class="bubble me voice" aria-label="A 4-second voice note asking how much was spent on plumbing at Shorouk this month"><span class="play" aria-hidden="true"></span><span class="wave" aria-hidden="true"></span><span class="dur">0:04</span></div>
+          <div class="bubble bot voice reply" aria-label="A 9-second spoken reply from QaidApp"><span class="play" aria-hidden="true"></span><span class="wave" aria-hidden="true"></span><span class="dur">0:09</span></div>
+          <div class="bubble bot" style="max-width:100%"><span class="heard">🎙️ Heard: “<bdi lang="ar">كم صرفنا على السباكة في الشروق هذا الشهر</bdi>”</span><b>📊 Plumbing · Shorouk project</b>
+            <ul class="rows"><li><span>Period</span><span>This month</span></li><li><span>Spent</span><span class="num">EGP 2,333</span></li><li><span>Entries</span><span class="num">2</span></li></ul></div>
+          <p class="demo-note">The answer arrives as speech, with the text to refer back to.</p>
         </div>
       </div>
     </section>
@@ -240,9 +243,15 @@
         <div class="feature">
           <div>
             <span class="ico-tile"><span class="ico ico-mic" aria-hidden="true"></span></span>
-            <h2 id="voice">Entries by voice</h2>
-            <p>A WhatsApp voice note is enough: QaidApp turns it into text, treats it as if you had typed it, and shows you what it heard before anything runs.</p>
+            <h2 id="voice">The voice assistant <span class="new-tag">New</span></h2>
+            <p>A WhatsApp voice note is enough: QaidApp turns it into text, treats it as if you had typed it, and shows you what it heard before anything runs. Ask it about your figures, and it can answer you by voice.</p>
             <ul>
+              <li>Questions: how much did we spend on plumbing this month, how much did we receive from the client, how much did we spend yesterday or across all projects, answered with the amount, the number of entries and the largest items</li>
+              <li>The day's summary in one message: several entries joined with words like “then” and “also”, shown with their total and saved with “Confirm all”</li>
+              <li>Spoken replies: always, only for your voice notes, or in text, in a male or female voice, chosen by each user on WhatsApp or in the app</li>
+              <li>Confirm and correct by speaking: “OK” and “save” confirm, and “no, transport 1,500” changes the entry before it is saved</li>
+              <li>An immediate alert to the manager for any voice entry from an employee above a limit set in the app, with the words the system heard</li>
+              <li>The transcript of each voice entry shows under it in the app for those the manager allows to see it</li>
               <li>Up to 60 seconds per note, in Egyptian or Gulf dialect or standard Arabic</li>
               <li>Spoken numbers are understood: “a hundred and fifty” is 150, “two thousand” is 2,000</li>
               <li>The entry is shown with the words heard, its item and amount, and one tap on Confirm saves it</li>
@@ -432,7 +441,11 @@
 
     <section class="prose band-wash">
       <div class="wrap guide">
-        <div class="guide-row"><h3>By voice</h3><div><div class="say" lang="ar" dir="rtl"><code>🎙️ «دفعت للسباك ألفين امبارح»</code><code>🎙️ «رصيد مشروع الشروق»</code></div><p>Any command in this guide can be said in a voice note of up to 60 seconds. QaidApp shows what it heard first, and an entry is saved with a single tap on Confirm.</p></div></div>
+        <div class="guide-row" id="voice"><h3>By voice</h3><div><div class="say" lang="ar" dir="rtl"><code>🎙️ «دفعت للسباك ألفين امبارح»</code><code>🎙️ «رصيد مشروع الشروق»</code></div><p>Any command in this guide can be said in a voice note of up to 60 seconds. QaidApp shows what it heard first, and an entry is saved with a single tap on Confirm.</p></div></div>
+        <div class="guide-row"><h3>Questions <span class="new-tag">New</span></h3><div><div class="say" lang="ar" dir="rtl"><code>كم صرفنا على السباكة في الشروق هذا الشهر</code><code>كم استلمنا من العميل</code><code>كم صرفنا امبارح</code></div><p>How much was spent on an item, received from the client, or spent in a period: the amount, the number of entries and the largest items. Periods: today, yesterday, a weekday, this or last week, this or last month, this year, or a date range. Needs the “view balance” permission.</p></div></div>
+        <div class="guide-row"><h3>The day's summary <span class="new-tag">New</span></h3><div><div class="say" lang="ar" dir="rtl"><code>ملخص اليوم: سباكة 2000، تنقلات 500، مشال 1200</code><code>مصاريف امبارح: سباكة 2000، نثريات 50</code></div><p>Several entries in one message, typed or spoken, shown together with their total and saved with “Confirm all”.</p></div></div>
+        <div class="guide-row"><h3>Confirm and correct by speaking <span class="new-tag">New</span></h3><div><div class="say" lang="ar" dir="rtl"><code>تمام</code><code>احفظ</code><code>إلغاء</code><code>لا، التنقلات 1500</code></div><p>OK, save, cancel, or a correction before saving, typed or spoken, on the latest entry waiting for confirmation.</p></div></div>
+        <div class="guide-row"><h3>Reply mode <span class="new-tag">New</span></h3><div><div class="say" lang="ar" dir="rtl"><code>الرد بالصوت</code><code>الرد بالصوت للرسائل الصوتية</code><code>الرد بالنص</code></div><p>Replies by voice always, only for your voice notes, or in text. The male or female voice is set on the user's page in the app.</p></div></div>
         <div class="guide-row"><h3>Record an entry</h3><div><div class="say" lang="ar" dir="rtl"><code>نقل 300</code><code>مصنعية كهرباء 800 الأسطى حسن</code></div><p>The item then the amount; anything after the amount becomes a note. The entry appears with its number for you to confirm.</p></div></div>
         <div class="guide-row"><h3>In your own words</h3><div><div class="say" lang="ar" dir="rtl"><code>استلمت من العميل 10000</code><code>دفعت للسباك ألفين امبارح</code><code>شريت اسمنت ب 4500</code></div><p>The verb sets the direction: “received” is money in, “paid” and “bought” are money out. Numbers written as words are understood.</p></div></div>
         <div class="guide-row"><h3>With a past date</h3><div><div class="say" lang="ar" dir="rtl"><code>نقل 05/12 300</code><code>سباكة 2000 امبارح</code></div><p>Day and month, or “yesterday” and “the day before”. Entries older than 7 days need the manager's permission.</p></div></div>
@@ -453,6 +466,8 @@
 
     <section class="prose band-wash">
       <div class="wrap faqs">
+        <details class="faq"><summary>Can QaidApp answer by voice?</summary><p>Yes, if you choose. Send “<bdi lang="ar">الرد بالصوت</bdi>” for spoken replies always, “<bdi lang="ar">الرد بالصوت للرسائل الصوتية</bdi>” for spoken replies when you speak and text when you type, or “<bdi lang="ar">الرد بالنص</bdi>” to go back. The male or female voice is chosen in the app. Confirmations arrive as speech, then their buttons.</p></details>
+        <details class="faq"><summary>Can I ask it about spending?</summary><p>Yes, typed or spoken: “<bdi lang="ar">كم صرفنا على السباكة في الشروق هذا الشهر؟</bdi>” (how much did we spend on plumbing at Shorouk this month?). It answers with the amount, the number of entries and the largest items, for the active project, the project you name, or all projects.</p></details>
         <details class="faq"><summary>Can I record entries with a voice note?</summary><p>Yes. Record a voice note of up to 60 seconds in the QaidApp chat, in dialect or standard Arabic. QaidApp turns it into text and shows it to you with the entry, and nothing is saved before you tap Confirm. We keep only the text, not the recording.</p></details>
         <details class="faq"><summary>How do I start?</summary><p>Write to us from the contact page and we set up your account with you as its manager. You then add your employees and projects in the app, and each user sends “<bdi lang="ar">مساعدة</bdi>” (help) to the QaidApp number on WhatsApp to begin.</p></details>
         <details class="faq"><summary>Do employees need to install an app?</summary><p>No. Recording entries happens entirely on WhatsApp. The app is for the manager and anyone who follows entries and reports.</p></details>
