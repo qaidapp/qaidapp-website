@@ -407,3 +407,23 @@ details.faq a { color: var(--orange-deep); font-weight: 600; }
 .voice-steps span { color: var(--steel-light); font-size: .97rem; }
 .voice-demo { color: var(--petrol-ink); }
 .voice-demo .bubble.me { margin-bottom: 12px; }
+
+/* ---------- the voice assistant (12/12/2026) ---------- */
+.new-pill { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; padding: 6px 16px 6px 6px; border-radius: 999px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35); color: #fff; font-weight: 500; font-size: .95rem; text-decoration: none; }
+[dir="rtl"] .new-pill { padding: 6px 6px 6px 16px; }
+.new-pill:hover, .new-pill:focus-visible { background: rgba(255,255,255,.24); }
+.new-pill .tag { background: var(--orange); color: #fff; border-radius: 999px; padding: 3px 12px; font-family: var(--display); font-weight: 600; font-size: .85rem; }
+.new-tag { display: inline-block; vertical-align: middle; margin-inline-start: 8px; background: var(--orange); color: #fff; border-radius: 999px; padding: 2px 10px; font-family: var(--display); font-weight: 600; font-size: .72rem; line-height: 1.6; }
+.voice-feats { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 14px; }
+.voice-feats li { border-inline-start: 3px solid var(--orange); padding-inline-start: 14px; }
+.voice-feats b { display: block; font-family: var(--display); font-size: 1.06rem; color: #fff; }
+.voice-feats span { color: var(--steel-light); font-size: .96rem; }
+.bubble.bot.voice.reply { background: var(--petrol); }
+.bubble.bot.voice.reply .play { border-color: transparent transparent transparent #fff; }
+.bubble.bot.voice.reply .wave { background: var(--orange); }
+.bubble.bot.voice.reply .dur { color: #fff; }
+.voice-demo .demo-note { margin: 4px 0 0; font-size: .86rem; color: var(--petrol-soft); }
+@media (prefers-reduced-motion: no-preference) {
+  .new-pill .tag { animation: pill-pulse 2.4s ease-in-out 3; }
+  @keyframes pill-pulse { 50% { box-shadow: 0 0 0 6px rgba(255,95,0,.28); } }
+}
