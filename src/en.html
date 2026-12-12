@@ -530,7 +530,7 @@
 
 <!-- page: privacy | title: Privacy policy | QaidApp | description: How QaidApp collects, uses and keeps data, including voice messages, who processes it, and how to ask for its deletion. -->
     <section class="page-head">
-      <div class="wrap"><h1>Privacy policy</h1><p class="updated">Last updated: 10 December 2026</p></div>
+      <div class="wrap"><h1>Privacy policy</h1><p class="updated">Last updated: 12 December 2026</p></div>
     </section>
 
     <section class="prose narrow">
@@ -551,7 +551,16 @@
           <li>We do not store the recording in QaidApp. Only the resulting text is kept in the message log, as text messages are.</li>
           <li>The text is shown to the sender before anything happens, and no entry is recorded and no command runs until they tap Confirm.</li>
           <li>OpenAI processes the recording through its API, does not use API data to train its models by default, and may keep it for a limited time to monitor abuse under its own policy.</li>
+          <li>The transcript of each voice entry stays linked to it while the account is in use, and only the manager and those the manager gives the “voice transcript” permission can see it.</li>
+          <li>If the manager sets a limit for large voice entries, every voice entry from an employee at or above it is sent to the managers on WhatsApp, with the words the system heard.</li>
           <li>Anyone who prefers not to use this can keep to text messages: every command is available in writing.</li>
+        </ul>
+        <h2>Spoken replies</h2>
+        <ul>
+          <li>Spoken replies are each user's choice, and replies are in text by default. A user changes this with a WhatsApp command or on their page in the app.</li>
+          <li>When spoken replies are on, we send only the reply text (such as an entry confirmation or a balance) to OpenAI to turn it into speech, then send the audio to you on WhatsApp.</li>
+          <li>We do not send your phone number with the text, and we do not keep the resulting audio file in QaidApp.</li>
+          <li>OpenAI processes the text through its API, does not use API data to train its models by default, and may keep it for a limited time to monitor abuse under its own policy.</li>
         </ul>
         <h2>How we use it</h2>
         <p>To record entries, calculate balances and profit and loss, send reports to the manager or the user who requests them, and send app sign-in codes. We do not use it for advertising or sell it.</p>
@@ -560,7 +569,7 @@
         <ul>
           <li>Meta (WhatsApp Business Platform): receiving messages and sending replies.</li>
           <li>Supabase: the database and the system's functions.</li>
-          <li>OpenAI: turning voice messages into text.</li>
+          <li>OpenAI: turning voice messages into text, and reply text into speech for users who choose spoken replies.</li>
           <li>Google (Gmail): sending reports by email.</li>
           <li>Cloudflare: hosting this website and forwarding the contact email.</li>
         </ul>
